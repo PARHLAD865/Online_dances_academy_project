@@ -1,0 +1,126 @@
+
+{% extends 'masterpage.html' %}
+{% load static %}
+
+{% block popular %}
+
+{% endblock %}
+
+{% block course %}
+
+
+{% endblock %}
+
+{% block slider %}
+
+
+{% endblock %}
+
+{% block latest %}
+
+{% endblock %}
+
+{% block gallery %}
+   
+{% endblock %}
+
+{% block container %}
+
+{% endblock %}
+
+{% block Queries %}
+
+{% endblock %}
+
+{% block header  %} 
+
+<div class="container-fluid" id="mainfooter">
+	<div class="row">
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-envelope"></i>Ndaprahaldsahu@gamil.com</a></div>
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-phone"></i>+91 9301735616</a></div>
+		<div class="col-md-4"></div>
+		<div class="col-md-2 fs-2"><a href="#"><i class="fab fa-viber"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-google-plus-g"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-facebook-square"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-facebook-messenger"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-skype"></i></a></div>
+		{% comment %} <div class="col-md-1 fs-3"><a href="/login/">Login/</a><a href="/register/">Register</a></div> {% endcomment %}
+	</div>
+</div>
+<!-- Top header Close -->
+<div class="main-header">
+	<div class="container">
+		<div class="logo-wrap" itemprop="logo">
+			<img src="{% static 'images/dancelogo2.png' %}" style="margin-top:-40px;">
+			<!-- <h1>Education</h1> -->
+		</div>
+		<div class="nav-wrap">
+			<nav class="nav-desktop" id="navbarmy">
+				<ul class="menu-list">
+					<li><a href="/adminhome/" class="current">AdminHome</a></li>
+					<li><a href="/adminhome/logout1/">Logout</a></li>
+				</ul>
+			</nav>
+			<div id="bar">
+				<i class="fas fa-bars"></i>
+			</div>
+			<div id="close">
+				<i class="fas fa-times"></i>
+			</div>
+		</div>
+	</div>
+</div>
+</header>
+
+		
+
+{% endblock %} 
+
+
+{% block banner %}
+     <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+    
+
+    <h2>Course Report</h2>
+    <table>
+        <tr>
+            <th>Course ID</th>
+            <th>Category</th>
+            <th>Name</th>
+            <th>Duration</th>
+            <th>Fees</th>
+            <th>Details</th>
+        </tr>
+        {% for course in courses %}
+        <tr>
+            <td>{{ course.courseid }}</td>
+            <td>{{ course.categorg }}</td>
+            <td>{{ course.coursename }}</td>
+            <td>{{ course.duration }}</td>
+            <td>{{ course.fees }}</td>
+            <td>{{ course.Coursedetails }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+{% endblock %}
+   

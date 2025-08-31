@@ -1,0 +1,890 @@
+{% load  static %}
+<!DOCTYPE html
+<html>
+<head>
+	<title>Online Dance</title>
+	<meta name="viewport" content="width=device-width">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" type="text/css" href="{% static 'css/all.css' %}">
+	{% comment %} <link rel="stylesheet" type="text/css" href="{% static 'css/form.css' %}"> {% endcomment %}
+	<link rel="stylesheet" type="text/css" href="{% static 'css/all.min.css' %}">
+	<link rel="stylesheet" type="text/css" href="{% static 'css/lightbox.css' %}">
+	<link rel="stylesheet" type="text/css" href="{% static 'css/flexslider.css' %}">
+	<link rel="stylesheet" type="text/css" href="{% static 'css/owl.carousel.css' %}">
+	<link rel="stylesheet" type="text/css" href="{% static 'css/owl.theme.default.css' %}">
+	<link rel="stylesheet" type="text/css" href="{% static 'css/jquery.rateyo.css' %}"/>
+	<!-- <link rel="stylesheet" type="text/css" href="css/jquery.mmenu.all.css" /> -->
+	<!-- <link rel="stylesheet" type="text/css" href="css/meanmenu.min.css"> -->
+	<link rel="stylesheet" type="text/css" href="{% static 'inner-page-style.css' %}">
+	<link rel="stylesheet" type="text/css" href=" {% static 'style.css' %}">
+	<link rel="stylesheet" type="text/css" href=" {% static 'css/bootstrap.min.css' %}">
+	
+	<link href="https://fonts.googleapis.com/css?family=Raleway:400,500,600,700" rel="stylesheet">
+
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+	<div id="page" class="site" itemscope itemtype="http://schema.org/LocalBusiness">
+		{% block header  %}
+		 {% comment %} <header class="site-header">
+			<div class="top-header">
+				<div class="container-fluid" id="mainmy">
+					<div class="row" style="display: flex;">
+							<div class="col-md-4" style="font-size:24px; float:left; margin-left:30px;">
+								<a href="nda" itemprop="email" style="color:white;"><i class="fas fa-envelope"></i>Ndaprahaldsahu@gamil.com</a>
+								<a href="tel:+91 9301735616" style="color:white; margin-left:30px;"><i class="fas fa-phone"></i>+91 9301735616</a>
+							</div>
+					   
+						<div class="col-md-8"  id="rohit">
+							<ul class="social-list " style="display:flex; color:orange; ">
+								<li><a href=""><i class="fab fa-viber"></i></a></li>
+								<li><a href=""><i class="fab fa-google-plus-g"></i></a></li>
+								<li><a href=""><i class="fab fa-facebook-square"></i></a></li>
+								<li><a href=""><i class="fab fa-facebook-messenger"></i></a></li>
+								<li><a href=""><i class="fab fa-twitter"></i></a></li>
+								<li><a href=""><i class="fab fa-skype"></i></a></li>
+							
+							    <li><a href="/login/">Login/</a></li>
+							    <li><a href="/register/">Register form</a></li>
+							</ul>
+						</div>
+				
+				    </div>
+				</div>
+			</div>  {% endcomment %}
+
+
+
+
+
+			{% comment %} <div class="container-fluid" id="mainfooter">
+				<div class="row">
+					<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-envelope"></i>Ndaprahaldsahu@gamil.com</a></div>
+					<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-phone"></i>+91 9301735616</a></div>
+					<div class="col-md-4"></div>
+					<div class="col-md-2 fs-2"><a href="#"><i class="fab fa-viber"></i></a>&nbsp;&nbsp;
+					<a href=""><i class="fab fa-google-plus-g"></i></a>&nbsp;&nbsp;
+					<a href=""><i class="fab fa-facebook-square"></i></a>&nbsp;&nbsp;
+					<a href=""><i class="fab fa-facebook-messenger"></i></a>&nbsp;&nbsp;
+					<a href=""><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+					<a href=""><i class="fab fa-skype"></i></a></div>
+					<div class="col-md-1 fs-3"><a href="/login/">Login/</a><a href="/register/">Register</a></div>
+				</div>
+			</div>  {% endcomment %}
+              
+			<div class="container-fluid bg-blue text-light py-3" id="mainfooter">
+				<div class="row text-center text-md-start align-items-center">
+					<!-- Contact Email -->
+					<div class="col-12 col-md-3 mb-2 mb-md-0 fs-5">
+						<a href="mailto:Ndaprahaldsahu@gmail.com" class="text-light text-decoration-none">
+							<i class="fas fa-envelope"></i> Ndaprahaldsahu@gmail.com
+						</a>
+					</div>
+					
+					<!-- Contact Phone -->
+					<div class="col-12 col-md-3 mb-2 mb-md-0 fs-5">
+						<a href="tel:+919301735616" class="text-light text-decoration-none">
+							<i class="fas fa-phone"></i> +91 9301735616
+						</a>
+					</div>
+					
+					<!-- Social Icons Dropdown for Mobile -->
+					<div class="col-12 col-md-4 mb-2 mb-md-0 text-center">
+						<button class="btn btn-outline-light d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#socialLinks">
+							media
+						</button>
+						<div class="collapse d-md-block" id="socialLinks">
+							<a href="#" class="text-light mx-2"><i class="fab fa-viber"></i></a>
+							<a href="#" class="text-light mx-2"><i class="fab fa-google-plus-g"></i></a>
+							<a href="#" class="text-light mx-2"><i class="fab fa-facebook-square"></i></a>
+							<a href="#" class="text-light mx-2"><i class="fab fa-facebook-messenger"></i></a>
+							<a href="#" class="text-light mx-2"><i class="fab fa-twitter"></i></a>
+							<a href="#" class="text-light mx-2"><i class="fab fa-skype"></i></a>
+						</div>
+					</div>
+					
+					<!-- Login/Register -->
+					<div class="col-12 col-md-2 text-center text-md-end fs-5">
+						<a href="/login/" class="text-light text-decoration-none">Login</a> /
+						<a href="/register/" class="text-light text-decoration-none">Register</a>
+					</div>
+				</div>
+			</div>
+			
+
+
+			<!-- Top header Close -->
+			{% comment %} <div class="main-header">
+				<div class="container">
+					<div class="logo-wrap" itemprop="logo">
+						<img src="{% static 'images/dancelogo2.png' %}" style="margin-top:-40px;">
+						<!-- <h1>Education</h1> -->
+					</div>
+					<div class="nav-wrap">
+						<nav class="nav-desktop" id="navbarmy">
+							<ul class="menu-list">
+								<li><a href="/">Home</a></li>
+								<li><a href="#popular">Course</a></li>
+								<li><a href="#about">About</a></li>
+								<li><a href="#gallery">Gallery</a></li>
+								<li><a href="#slider1">Contact</a></li>
+							</ul>
+						</nav>
+						<div id="bar">
+							<i class="fas fa-bars"></i>
+						</div>
+						<div id="close">
+							<i class="fas fa-times"></i>
+						</div>
+					</div>
+				</div>
+			</div> {% endcomment %}
+
+			<div class="main-header bg-white text-dark py-3">
+				<div class="container d-flex justify-content-between align-items-center">
+					<!-- Logo -->
+					<div class="logo-wrap" itemprop="logo">
+						<h1>Dance academy</h1>
+						{% comment %} <img src="{% static 'images/dancelogo2.png' %}" style="margin-top:-20px; max-width: 120px;"> {% endcomment %}
+					</div>
+					
+					<!-- Navigation -->
+					<nav class="nav-desktop d-none d-md-block">
+						<ul class="menu-list d-flex gap-3 m-0 list-unstyled">
+							<li><a href="/" class="text-dark text-decoration-none">Home</a></li>
+							<li><a href="#popular" class="text-dark text-decoration-none">Course</a></li>
+							<li><a href="#about" class="text-dark text-decoration-none">About</a></li>
+							<li><a href="#gallery" class="text-dark text-decoration-none">Gallery</a></li>
+							<li><a href="#slider1" class="text-dark text-decoration-none">Contact</a></li>
+						</ul>
+					</nav>
+					
+					<!-- Mobile Menu Toggle -->
+					<div class="d-md-none">
+						<button id="bar" class="btn btn-outline-dark" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu">
+							<i class="fas fa-bars"></i>
+						</button>
+					</div>
+				</div>
+				
+				<!-- Mobile Menu -->
+				<div class="collapse d-md-none text-center bg-white p-3" id="mobileMenu">
+					<button id="close" class="btn btn-outline-dark mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu">
+						<i class="fas fa-times"></i>
+					</button>
+					<ul class="list-unstyled">
+						<li><a href="/" class="text-dark text-decoration-none d-block py-2">Home</a></li>
+						<li><a href="#popular" class="text-dark text-decoration-none d-block py-2">Course</a></li>
+						<li><a href="#about" class="text-dark text-decoration-none d-block py-2">About</a></li>
+						<li><a href="#gallery" class="text-dark text-decoration-none d-block py-2">Gallery</a></li>
+						<li><a href="#slider1" class="text-dark text-decoration-none d-block py-2">Contact</a></li>
+					</ul>
+				</div>
+			</div>
+			
+		</header>
+       {% endblock %}
+
+
+
+         {% block banner %}
+		<!-- Header Close -->
+		<div class="banner">
+			<div class="owl-four owl-carousel" itemprop="image">
+				<img src="{% static './images/frontpage.jpg' %}" alt="Image of Bannner">
+				<img src="{% static './images/seconfron.jpg' %}" alt="Image of Bannner">
+				<img src="{% static  './images/second1.png' %}" alt="Image of Bannner">
+			</div>
+			<div class="container" itemprop="description">
+				<h1>welcome to education Online DANCE</h1>h1
+				<h3>With our advance search feature you can now find the trips for you...</h3>
+			</div>
+			 <div id="owl-four-nav" class="owl-nav"></div>
+		</div>
+
+		{% endblock %}
+		<!-- <div class="banner">
+			<div class="owl-five owl-carousel owl-theme">
+	            <div class="item-video">
+            		<iframe width="100%" height="450" src="https://www.youtube.com/embed/ENVW3uZ3a-4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+            		</iframe>
+	            </div>
+	            <div class="item-video">
+	            	<iframe width="100%" height="450" src="https://www.youtube.com/embed/0bfk90rWV9U" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+	            </div>
+	            <div class="item-video">
+	            	<iframe width="100%" height="450" src="https://www.youtube.com/embed/ktvTqknDobU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+	            </div>
+	            <div class="item-video">
+            		<iframe width="100%" height="450" src="https://www.youtube.com/embed/ENVW3uZ3a-4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+            		</iframe>
+	            </div>
+	            <div class="item-video">
+	            	<iframe width="100%" height="450" src="https://www.youtube.com/embed/0bfk90rWV9U" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+	            </div>
+	            <div class="item-video">
+	            	<iframe width="100%" height="450" src="https://www.youtube.com/embed/ktvTqknDobU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+	            </div>
+          </div>
+		</div> -->
+		<!-- Banner Close -->
+
+		{% block popular %}
+	<div id="popular">
+		<div class="page-heading">
+			<div class="container">
+				<h2>popular courses</h2>
+			</div>
+		</div>
+
+		<!-- Popular courses End -->
+		<div class="learn-courses">
+			<div class="container">
+				<div class="courses">
+					<div class="owl-one owl-carousel">
+						<div class="box-wrap" itemprop="event" itemscope itemtype=" http://schema.org/Course">
+							<div class="img-wrap" itemprop="image"><img src="{% static './images/p4.jpg' %}" alt="courses picture"></div>
+								<a href="#" class="learn-desining-banner" itemprop="name">Kathak Dance >>></a>
+							<div class="box-body" itemprop="description">
+								<p>✨ "Every rhythm tells a story, every gesture expresses an emotion – Kathak is not just a dance, it is a journey that touches the soul." 💫</p>
+								<section itemprop="time">
+									<p><span>Duration:</span> 1Years</p>
+									<p><span>Class Time:</span> 6am-12am / 11am-5pm</p>
+									<p><span>Fees:</span> 4,00,00</p>
+								</section>
+							</div>
+						</div>
+
+						<div class="box-wrap" itemprop="event" itemscope itemtype=" http://schema.org/Course">
+							<div class="img-wrap"  itemprop="image"><img src="{% static './images/p2.jpg' %}" alt="courses picture"></div>
+								<a href="#" class="learn-desining-banner" itemprop="name"> Bharatanatyam dance>>></a>
+							<div class="box-body" itemprop="description">
+								<p>✨ "Bharatanatyam is not just a dance, but a journey of devotion and art that touches both the heart and soul." 💫</p>
+								<section itemprop="time">
+									<p><span>Duration:</span> 2 Years</p>
+									<p><span>Class Time:</span> 6am-12am / 11am-5pm</p>
+									<p><span>Fees:</span> 3,00,00</p>
+								</section>
+							</div>
+						</div>
+
+						<div class="box-wrap" itemprop="event" itemscope itemtype=" http://schema.org/Course">
+							<div class="img-wrap"  itemprop="image"><img src="{% static './images/p3.jpg' %}" alt="courses picture"></div>
+								<a href="#" class="learn-desining-banner" itemprop="name">Learn Web Designing >>></a>
+							<div class="box-body" itemprop="description">
+								<p>Lorem Ipsum lorem ipsum Lorem Ipsum lorem ipsum Lorem Ipsum lorem ipsum Lorem Ipsum lorem ipsum Lorem Ipsum lorem ipsum Lorem Ipsum lorem ipsum</p>
+								<section itemprop="time">
+									<p><span>Duration:</span> 4 Years</p>
+									<p><span>Class Time:</span> 6am-12am / 11am-5pm</p>
+									<p><span>Fee:</span> 4,00,000</p>
+								</section>
+							</div>
+						</div>
+
+
+						<div class="box-wrap" itemprop="event" itemscope itemtype=" http://schema.org/Course">
+							<div class="img-wrap"  itemprop="image"><img src="{% static 'images/p2.jpg' %}" alt="courses picture"></div>
+								<a href="#" class="learn-desining-banner" itemprop="name">Odissi  dance>>></a>
+							<div class="box-body" itemprop="description">
+								<p>✨ "Odissi dance is a divine offering, where every movement of the dancer expresses devotion." 💫</p>
+								<section itemprop="time">
+									<p><span>Duration:</span> 1.5 Years</p>
+									<p><span>Class Time:</span> 6am-12am / 11am-5pm</p>
+									<p><span>Fee:</span> 2,00,00</p>
+								</section>
+							</div>
+						</div>
+
+						<div class="box-wrap" itemprop="event" itemscope itemtype=" http://schema.org/Course">
+							<div class="img-wrap"  itemprop="image"><img src="{% static './images/final_hd_image_4.png' %}" alt="courses picture"></div>
+								<a href="#" class="learn-desining-banner" itemprop="name">Mohiniyattam dance>>></a>
+							<div class="box-body" itemprop="description">
+								<p>Today, Mohiniyattam is a renowned classical dance form that is admired both in India and abroad. Many institutions offer training in this art, and dance enthusiasts continue to learn and preserve its rich tradition.</p>
+								<section itemprop="time">
+									<p><span>Duration:</span> 4 Years</p>
+									<p><span>Class Time:</span> 6am-12am / 11am-5pm</p>
+									<p><span>Fee:</span> 4,00,000</p>
+								</section>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+	
+		</div>
+    </div>
+		{% endblock  %}
+
+
+		{% block course %}
+		<!-- Learn courses End -->
+	<div id="about">	
+		<section class="whyUs-section">
+			<div class="container">
+				<div class="featured-points">
+					<ul>
+						<li><i class="fas fa-book"></i> free books for students</li>
+						<li><i class="fas fa-money-check-alt"></i> affordable fees</li>
+						<li><i class="fas fa-chalkboard-teacher"></i> experienced teachers</li>
+						<li> <i class="fas fa-book"></i> free books for students</li>
+					</ul>
+				</div>
+				<div class="whyus-wrap">
+					<h1>why us?</h1>
+					<p itemprop="description">✨ "Welcome to National Dance Academy, where passion meets perfection!
+						Our mission is to bring art to life through dance. At our academy, experienced and skilled instructors guide you, helping you master both the fundamentals and advanced techniques of dance.
+						
+						Whether you want to learn Kathak, Bharatanatyam, Hip-hop, or Salsa, we offer specialized classes for all levels. Our teaching approach focuses on individual attention and practice-oriented learning, ensuring that every student refines their skills and expresses their creativity.
+						
+						👉 "Join us and let your feet tell a story!" 💃✨</p>
+
+					{% comment %} <a href="#" class="read-more-btn">read more</a> {% endcomment %}
+				</div>
+			</div>
+		</section>
+		<!-- Closed WhyUs section -->
+	</div>	
+         {% endblock %}
+
+
+		 {% block gallery %}
+		<!---gallery-->
+<style>
+#allimagesize {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.gallery-img-wrap {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Image Styling */
+.gallery-img-wrap img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Media Queries for different screen sizes */
+@media (min-width: 768px) {
+    .gallery-img-wrap {
+        width: 48%;
+    }
+}
+
+@media (min-width: 1024px) {
+    .gallery-img-wrap {
+        width: 30%;
+    }
+}
+
+/* For Mobile Devices */
+@media (max-width: 767px) {
+    .gallery-img-wrap {
+        width: 100%;
+    }
+}
+</style>
+
+		<div id="gallery">
+			<section class="page-heading">
+				<div class="container">
+					<h2>gallery</h2>
+				</div>
+			</section>
+			<section id="allimagesize" class="gallery-images-section" itemprop="image" itemscope itemtype=" http://schema.org/ImageGallery">
+				<div class="gallery-img-wrap">
+					<a href="./images/chandiarh.jpg" data-lightbox="example-set" data-title="Click the right half of the image to move forward.">
+						<img src="{% static './images/chandiarh.jpg' %}" alt="gallery-images">
+					</a>
+				</div>
+				<div class="gallery-img-wrap">
+					<a href="images/p2.jpg" data-lightbox="example-set" data-title="Click the right half of the image to move forward.">
+						<img src="{% static './images/p2.jpg' %}" alt="gallery-images">
+					</a>
+				</div>
+				<div class="gallery-img-wrap">
+					<a href="images/chaau.jpg" data-lightbox="example-set" data-title="Click the right half of the image to move forward.">
+						<img src="{% static 'images/chaau.jpg' %}" alt="gallery-images">
+					</a>
+				</div>
+				<div class="gallery-img-wrap">
+					<a href="images/p4.jpg" data-lightbox="example-set" data-title="Click the right half of the image to move forward.">
+						<img src="{% static 'images/p4.jpg' %}" alt="gallery-images">
+					</a>
+				</div>
+				<div class="gallery-img-wrap">
+					<a href="images/garba.jpg" data-lightbox="example-set" data-title="Click the right half of the image to move forward.">
+						<img src="{% static 'images/garba.jpg' %}" alt="gallery-images">
+					</a>
+				</div>
+				<div class="gallery-img-wrap">
+					<a href="images/kathakali.jpg" data-lightbox="example-set" data-title="Click the right half of the image to move forward.">
+						<img src="{% static 'images/kathakali.jpg' %}" alt="gallery-images">
+					</a>
+				</div>
+				<div class="gallery-img-wrap">
+					<a href="images/mohiniyattam.jpg" data-lightbox="example-set" data-title="Click the right half of the image to move forward.">
+						<img src="{% static 'images/mohiniyattam.jpg' %}" alt="gallery-images">
+					</a>
+				</div>
+				<div class="gallery-img-wrap">
+					<a href="images/manipuri.jpg" data-lightbox="example-set" data-title="Click the right half of the image to move forward.">
+						<img src="{% static 'images/manipuri.jpg' %}" alt="gallery-images">
+					</a>
+				</div>
+				<div class="gallery-img-wrap">
+					<a href="images/p2.jpg" data-lightbox="example-set" data-title="Click the right half of the image to move forward.">
+						<img src="{% static './images/p3.jpg' %}" alt="gallery-images">
+					</a>
+				</div>
+				<div class="gallery-img-wrap">
+					<a href="./images/chhau.jpg" data-lightbox="example-set" data-title="Click the right half of the image to move forward.">
+						<img src="{% static 'images/chhau.jpg' %}" alt="gallery-images">
+					</a>
+				</div>
+				<div class="gallery-img-wrap">
+					<a href="images/bhangra1.jpg" data-lightbox="example-set" data-title="Click the right half of the image to move forward.">
+						<img src="{% static 'images/bhangra1.jpg' %}" alt="gallery-images">
+					</a>
+				</div>
+				<div class="gallery-img-wrap">
+					<a href="images/bhangra2.jpg" data-lightbox="example-set" data-title="Click the right half of the image to move forward.">
+						<img src="{% static 'images/bhangra2.jpg' %}" alt="gallery-images">
+					</a>
+				</div>
+			</section>
+        </div>
+		{% endblock %}
+		<!-- End of gallery Images -->
+
+
+	    {% block container %}
+		<section class="page-heading">
+			<div class="container">
+				<h2>upcomming events</h2>
+			</div>
+		</section>
+		<section class="events-section" itemprop="event" itemscope itemtype=" http://schema.org/Event"  id="upcommingimge">
+			<div class="container">
+				<div class="event-wrap">
+					<div class="img-wrap" itemprop="image">
+						<img src="{% static 'images/shallow.jpg' %}" alt="event images">
+					</div>
+					<div class="details" class="upcommingdetails">
+						<a href=""><h3 itemprop="name">Bhangra.</h3></a>
+						<p itemprop="description">"Bhangra is a vibrant and energetic folk dance from Punjab, traditionally performed during harvest festivals like Vaisakhi. Known for its lively beats and powerful movements, it celebrates joy, community, and cultural pride."</p>
+
+						<h5 itemprop="startDate"><i class="far fa-clock"></i> july 17,2025 | 11am</h5>
+						{% comment %} <h5 itemprop="location"><i class="fas fa-map-marker-alt"></i> Hotel Malla, Lainchaur</h5> {% endcomment %}
+					</div>
+				</div>
+
+				<div class="event-wrap">
+					<div class="img-wrap" itemprop="image">
+						<img src="{% static 'images/p3.jpg' %}" alt="event images">
+					</div>
+					<div class="details"  class="upcommingdetails">
+						<a href=""><h3 itemprop="name">Hip-Hop.</h3></a>
+						<p itemprop="description">"Hip-Hop is a modern street dance style that originated in the USA. It's known for its freestyle movements, dynamic energy, and strong connection to urban youth culture. Often performed to rap or beat-driven music, it represents creativity, individuality, and self-expression."</p>
+						<h5 itemprop="startDate"><i class="far fa-clock"></i> August 17,2020 | 11am</h5>
+						{% comment %} <h5 itemprop="location"><i class="fas fa-map-marker-alt"></i> Hotel Malla, Lainchaur</h5> {% endcomment %}
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+		{% endblock %}
+		<!-- End of Events section -->
+
+
+       <!-----
+		<section class="what-other-say">
+
+
+
+       
+			<div class="container">
+				<div class="wrap-others-say" itemprop="review" itemscope itemtype="http://schema.org/ReviewAction">
+					<h1>what other say about us</h1>
+					<div id="carousel" class="flexslider">
+						<ul class="slides">
+							<li class="img-wrap">
+								<figure itemprop="image">
+									<img src="images/review-big-img.jpg" alt="Person Image">
+									<figcaption class="hidden">
+										<h3>Sagar Sapkota</h3>
+										<h4>UI Designer</h4>
+									</figcaption>
+								</figure>
+							</li>
+							<li class="img-wrap">
+								<figure itemprop="image">
+									<img src="images/review-big-img.jpg" alt="Person Image">
+									<figcaption class="hidden">
+										<h3>Sagar Sapkota</h3>
+										<h4>UI Designer</h4>
+									</figcaption>
+								</figure>
+							</li>
+							<li class="img-wrap">
+								<figure itemprop="image">
+									<img src="images/review-big-img.jpg" alt="Person Image">
+									<figcaption class="hidden">
+										<h3>Sagar Sapkota</h3>
+										<h4>UI Designer</h4>
+									</figcaption>
+								</figure>
+							</li>
+							<li class="img-wrap">
+								<figure itemprop="image">
+									<img src="images/review-big-img.jpg" alt="Person Image">
+									<figcaption class="hidden">
+										<h3>Sagar Sapkota</h3>
+										<h4>UI Designer</h4>
+									</figcaption>
+								</figure>
+							</li>
+							<li class="img-wrap">
+								<figure itemprop="image">
+									<img src="images/review-big-img.jpg" alt="Person Image">
+									<figcaption class="hidden">
+										<h3>Sagar Sapkota</h3>
+										<h4>UI Designer</h4>
+									</figcaption>
+								</figure>
+							</li>
+							<li class="img-wrap">
+								<figure itemprop="image">
+									<img src="images/review-big-img.jpg" alt="Person Image">
+									<figcaption class="hidden">
+										<h3>Sagar Sapkota</h3>
+										<h4>UI Designer</h4>
+									</figcaption>
+								</figure>
+							</li>
+							<li class="img-wrap">
+								<figure itemprop="image">
+									<img src="images/review-big-img.jpg" alt="Person Image">
+									<figcaption class="hidden">
+										<h3>Sagar Sapkota</h3>
+										<h4>UI Designer</h4>
+									</figcaption>
+								</figure>
+							</li>
+							<li class="img-wrap">
+								<figure itemprop="image">
+									<img src="images/review-big-img.jpg" alt="Person Image">
+									<figcaption class="fig">
+										<h3 class="hidden">Sagar Sapkota</h3>
+										<h4 class="hidden">UI Designer</h4>
+									</figcaption>
+								</figure>
+							</li>
+						</ul>
+					</div>
+             ------>
+            
+			        {% block  slider  %}
+					<div id="slider1">
+						<div id="slider" class="flexslider">
+							<ul class="slides">
+								<li>
+									<div class="testimonial-holder" itemprop="description">
+										<strong class="title">Amazing service and amazing team. Thank you!</strong>
+										<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus tristique fer-<br/>mentum mauris, non tincidunt arcu venenatis vel. Nam et vehicula turpis. Ut nunc purus, mattis eu odio a, egestas facilisis nibh. Mauris magna diam, iaculis vitae sapien non, pharetra congue purus. Phasellus in odio purus.</p>
+										<div class="rateYo"></div>
+									</div>
+								</li>
+								<li>
+									<div class="testimonial-holder" itemprop="description">
+										<strong class="title">Very Satisfaied with their service</strong>
+										<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus tristique fer-<br/>mentum mauris, non tincidunt arcu venenatis vel. Nam et vehicula turpis. Ut nunc purus, mattis eu odio a, egestas facilisis nibh. Mauris magna diam, iaculis vitae sapien non, pharetra congue purus. Phasellus in odio purus.</p>
+										<div class="rateYo"></div>
+									</div>
+								</li>
+								<li>
+									<div class="testimonial-holder" itemprop="description">
+										<strong class="title">Quick, efficient and meets your expectations</strong>
+										<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus tristique fer-<br/>mentum mauris, non tincidunt arcu venenatis vel. Nam et vehicula turpis. Ut nunc purus, mattis eu odio a, egestas facilisis nibh. Mauris magna diam, iaculis vitae sapien non, pharetra congue purus. Phasellus in odio purus.</p>
+										<div class="rateYo"></div>
+									</div>
+								</li>
+								<li>
+									<div class="testimonial-holder" itemprop="description">
+										<strong class="title">The website was according our imagination</strong>
+										<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus tristique fer-<br/>mentum mauris, non tincidunt arcu venenatis vel. Nam et vehicula turpis. Ut nunc purus, mattis eu odio a, egestas facilisis nibh. Mauris magna diam, iaculis vitae sapien non, pharetra congue purus. Phasellus in odio purus.</p>
+										<div class="rateYo"></div>
+									</div>
+								</li>
+								<li>
+									<div class="testimonial-holder" itemprop="description">
+										<strong class="title">Amazing service and amazing team. Thank you!</strong>
+										<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus tristique fer-<br/>mentum mauris, non tincidunt arcu venenatis vel. Nam et vehicula turpis. Ut nunc purus, mattis eu odio a, egestas facilisis nibh. Mauris magna diam, iaculis vitae sapien non, pharetra congue purus. Phasellus in odio purus.</p>
+										<div class="rateYo"></div>
+									</div>
+								</li>
+								<li>
+									<div class="testimonial-holder" itemprop="description">
+										<strong class="title">Very Satisfaied with their service</strong>
+										<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus tristique fer-<br/>mentum mauris, non tincidunt arcu venenatis vel. Nam et vehicula turpis. Ut nunc purus, mattis eu odio a, egestas facilisis nibh. Mauris magna diam, iaculis vitae sapien non, pharetra congue purus. Phasellus in odio purus.</p>
+										<div class="rateYo"></div>
+									</div>
+								</li>
+								<li>
+									<div class="testimonial-holder" itemprop="description">
+										<strong class="title">Quick, efficient and meets your expectations</strong>
+										<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus tristique fer-<br/>mentum mauris, non tincidunt arcu venenatis vel. Nam et vehicula turpis. Ut nunc purus, mattis eu odio a, egestas facilisis nibh. Mauris magna diam, iaculis vitae sapien non, pharetra congue purus. Phasellus in odio purus.</p>
+										<div class="rateYo"></div>
+									</div>
+								</li>
+								<li>
+									<div class="testimonial-holder" itemprop="description">
+										<strong class="title">The website was according our imagination</strong>
+										<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus tristique fer-<br/>mentum mauris, non tincidunt arcu venenatis vel. Nam et vehicula turpis. Ut nunc purus, mattis eu odio a, egestas facilisis nibh. Mauris magna diam, iaculis vitae sapien non, pharetra congue purus. Phasellus in odio purus.</p>
+										<div class="rateYo"></div>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+               {%  endblock %}
+          <!-----
+			<div class="container">
+				<h4 class="article-subtitle">Get to Know</h4>
+				<h2 class="head">what our customer say</h2>
+				<div class="three owl-carousel owl-theme">
+					<div class="customer-item" itemscope itemtype="http://schema.org/Rating">
+						<div class="border">
+							<div class="customer">
+								<figure>
+									<img class="customer-img" src="images/customer-img.jpg" alt="Person image">
+									<figcaption>
+										<span itemprop="author">SAGAR KUMAR SAPKOTA</span>
+										<div class="rateYo" itemprop="ratingValue"></div>
+									</figcaption>
+								</figure>
+							</div>
+							<div class="customer-review">
+								<p itemprop="description">
+									"Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+									tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+									quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+									consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+									cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non"
+								</p>
+							</div>
+						</div>
+					</div>
+					<div class="customer-item" itemscope itemtype="http://schema.org/Rating">
+						<div class="border">
+							<div class="customer">
+								<figure>
+									<img class="customer-img" src="images/customer-img.jpg" alt="Person image">
+									<figcaption>
+										<span itemprop="author">SAGAR KUMAR SAPKOTA</span>
+										<div class="rateYo" itemprop="ratingValue"></div>
+									</figcaption>
+								</figure>
+							</div>
+							<div class="customer-review">
+								<p itemprop="description">
+									"22222Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+									tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+									quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+									consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+									cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non"
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		----->
+		<!-- End of Others talk -->
+
+		{% block latest %}
+		<section class="page-heading">
+			<div class="container">
+				<h2>latest news</h2>
+			</div>
+		</section>
+		<section class="latest-news">
+			<div class="container" itemprop="event" itemscope itemtype=" http://schema.org/Event">
+				<div class="owl-two owl-carousel">
+					<div class="news-wrap" itemprop="event">
+						<div class="news-img-wrap" itemprop="image">
+							<img src="{% static 'images/fitnees2.jpg' %}" alt="Latest News Images">
+						</div>
+						<div class="news-detail" itemprop="description">
+							<a href=""><h1>Queer Tango gaining momentum in Buenos Aires.</h1></a>
+							<h2 itemprop="startDate">By Admin | 20 july. 2025</h2>
+
+							<p>Events like Milonga Tango Queer La Marsháll have become safe spaces for the LGBTQ+ community. In these inclusive gatherings, dancers are challenging traditional rules and breaking gender norms.</p>
+						</div>
+					</div>
+
+					<div class="news-wrap" itemprop="event">
+						<div class="news-img-wrap" itemprop="image">
+							<img src="{% static 'images/fitness1.jpg' %}" alt="Latest News Images">
+						</div>
+						<div class="news-detail" itemprop="description">
+							<a href=""><h1>West Africa</h1></a>
+							<h2 itemprop="startDate">By Admin | 20 Dec. 2025</h2>
+
+							<p>West Africa's dance traditions are thousands of years old. Dance here is not just an art form, but an important part of life — every celebration, ceremony, or community event is accompanied by dance.</p>
+						</div>
+					</div>
+
+					{% comment %} <div class="news-wrap" itemprop="event">
+						<div class="news-img-wrap" itemprop="image">
+							<img src="{% static 'images/latest-new-img.jpg' %}" alt="Latest News Images">
+						</div>
+						<div class="news-detail" itemprop="description">
+							<a href=""><h1>Orientation Programme for new Students.</h1></a>
+							<h2 itemprop="startDate">By Admin | 20 Dec. 2018</h2>
+
+							<p>Orientation Programme for new sffs Students. Orientatin Programmes for new Students.. Orientatin Programmes for new Students</p>
+						</div>
+					</div> {% endcomment %}
+				</div>
+			</div>
+		</section>
+
+		{% endblock %}
+		<!-- Latest News CLosed -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		{% block Queries %}
+         
+		<footer class="page-footer" itemprop="footer" itemscope itemtype="http://schema.org/WPFooter">
+			<div class="footer-first-section">
+				<div class="container">
+					<div class="box-wrap" itemprop="about">
+						<header>
+							<h1>about</h1>
+						</header>
+						<p>this is a great start for and dance. Personnel or oganization to start the online business with 1 click</p>
+
+						<h4><a href="tel:+9779813639131"><i class="fas fa-phone"></i> +91 9301735616</a></h4>
+						<h4><a href="mailto:info@educationpro.com"><i class="fas fa-envelope"></i>Nda@danceacademy.com</a></h4>
+						<h4><a href="#"><i class="fas fa-map-marker-alt"></i>universal, informatics, indore</a></h4>
+					</div>
+
+					<div class="box-wrap">
+						<header>
+							<h1>links</h1>
+						</header>
+						<ul>
+							<li><a href="/">Home</a></li>
+							<li><a href="#popular">Course</a></li>
+							<li><a href="#about">About</a></li>
+							<li><a href="#">Gallery</a></li>
+							<li><a href="#">Contact</a></li>
+							
+						</ul>
+					</div>
+
+					<div class="box-wrap">
+						<header>
+							<h1>recent courses</h1>
+						</header>
+						<div class="recent-course-wrap">
+							{% comment %} <img src="{% static 'images/ui-ux.jpg' %}" alt="Ui/Ux Designing"> {% endcomment %}
+							<a href=""><div class="course-name">
+								<h3>Fitness courses</h3>
+							</div></a>
+						</div>
+						<div class="recent-course-wrap">
+							{% comment %} <img src="{% static 'images/ui-ux.jpg' %}" alt="Ui/Ux Designing">{% endcomment %}
+							<a href=""><div class="course-name"> 
+								<h3>tradditional courses</h3>
+							</div></a>
+						</div>
+					</div>
+
+					<div class="box-wrap">
+						<header>
+							<h1>quick contact</h1>
+						</header>
+						<section class="quick-contact">
+							<input type="email" name="email" placeholder="Your Email*">
+							<textarea placeholder="Type your message*"></textarea>
+							<button>send message</button>
+						</section>
+					</div>
+
+				</div>
+			</div>
+			<!-- End of box-Wrap -->
+			<div class="footer-second-section">
+				<div class="container">
+					<hr class="footer-line">
+					<ul class="social-list">
+						<li><a href=""><i class="fab fa-facebook-square"></i></a></li>
+						<li><a href=""><i class="fab fa-twitter"></i></a></li>
+						<li><a href=""><i class="fab fa-skype"></i></a></li>
+						<li><a href=""><i class="fab fa-youtube"></i></a></li>
+						<li><a href=""><i class="fab fa-instagram"></i></a></li>
+					</ul>
+					<hr class="footer-line">
+				</div>
+			</div>
+			<div class="footer-last-section">
+				<div class="container">
+					<p>Copyright 2025 &copy; danceacademy.com <span> | </span>designed and developed by <a href="https://labtheme.com">prahlad sahu</a></p>
+				</div>
+			</div>
+		</footer>
+		{% endblock %}
+
+
+
+
+
+
+	</div>
+	<script type="text/javascript" src="{% static 'js/jquery-3.3.1.min.js' %}"></script>
+	<script type="text/javascript" src="  {%  static 'js/lightbox.js' %}"></script>
+	<script type="text/javascript" src="{% static 'js/all.js' %}"></script>
+	{% comment %} <script type="text/javascript" src="{% static 'js/form.js' %}"></script> {% endcomment %}
+	<script type="text/javascript" src="{% static 'js/isotope.pkgd.min.js' %}"></script>
+	<script type="text/javascript" src="{% static 'js/owl.carousel.js' %}"></script>
+	<script type="text/javascript" src="{% static 'js/jquery.flexslider.js' %}"></script>
+	<script type="text/javascript" src="{% static 'js/jquery.rateyo.js' %}"></script>
+	<!-- <script type="text/javascript" src="js/jquery.mmenu.all.js"></script> -->
+	<!-- <script type="text/javascript" src="js/jquery.meanmenu.min.js"></script> -->
+	<script type="text/javascript" src="{% static 'js/custom.js' %}"></script>
+	
+</body>
+</html>

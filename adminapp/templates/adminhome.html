@@ -1,0 +1,191 @@
+{% extends 'masterpage.html' %}
+{% load static %}
+
+{% block popular %}
+
+{% endblock %}
+
+{% block course %}
+
+
+{% endblock %}
+
+{% block slider %}
+
+{% endblock %}
+
+{% block latest %}
+
+{% endblock %}
+
+{% block gallery %}
+   
+{% endblock %}
+
+{% block container %}
+
+{% endblock %}
+
+{% block Queries %}
+
+{% endblock %}
+
+{% block header  %} 
+
+<div class="container-fluid" id="mainfooter">
+	<div class="row">
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-envelope"></i>Ndaprahaldsahu@gamil.com</a></div>
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-phone"></i>+91 9301735616</a></div>
+		<div class="col-md-4"></div>
+		<div class="col-md-2 fs-2"><a href="#"><i class="fab fa-viber"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-google-plus-g"></i></a>&nbsp;
+		<a href=""><i class="fab fa-facebook-square"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-facebook-messenger"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-skype"></i></a></div>
+		{% comment %} <div class="col-md-1 fs-3"><a href="/login/">Login/</a><a href="/register/">Register</a></div> {% endcomment %}
+	</div>
+</div>
+<!-- Top header Close -->
+<div class="main-header">
+	<div class="container">
+		<div class="logo-wrap" itemprop="logo">
+			<img src="{% static 'images/dancelogo2.png' %}" style="margin-top:-40px;">
+			<!-- <h1>Education</h1> -->
+		</div>
+		<div class="nav-wrap">
+			<nav class="nav-desktop" id="navbarmy">
+				<ul class="menu-list">
+					<li><a href="/" class="current">Home</a></li>
+					<li><a href="/adminhome/logout1/">Logout</a></li>
+				</ul>
+			</nav>
+			<div id="bar">
+				<i class="fas fa-bars"></i>
+			</div>
+			<div id="close">
+				<i class="fas fa-times"></i>
+			</div>
+		</div>
+	</div>
+</div>
+</header>
+
+		
+
+{% endblock %} 
+
+{% block banner %}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="{% static 'admin.css' %}">
+<div id="container">
+	    <div id="dashboard">        
+			<div id="heading_dash">
+				<a href="#"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+			</div>
+			<div id="heading_dash1">
+			    <p class="pragraph">Welcome Your Profile:{{name}}</p>
+		    </div>
+		</div>
+
+		<div class="dashboard">
+			<div id="heading_dash">
+				<a href="manage_students"><i class="fas fa-users"></i> User Management</a>
+			</div>
+			<div id="dash_feture">
+				
+					<ul>
+						<li><a href="studentadd/"><i class="fas fa-3x  fa-user-plus"></i><br> Student&nbsp;Add</a></li>
+						<li><a href="updatestudent/"><i class="fas fa-3x  fa-user-edit"></i><br> Student&nbsp;Update</a></li>
+						<li><a href="#"><i class="fas fa-3x  fa-user-minus"></i><br>Student&nbsp;Remove</a></li>
+						<li><a href="instructorpage/"><i class="fas fa-3x  fa-3x  fa-chalkboard-teacher"></i><br>Manage&nbsp;Instructor</a></li>
+						<li><a href="activestudent/"><i class="fas fa-3x  fa-user-check"></i><br>Active&nbsp;Student</a></li>
+						<li><a href="totalstudent/"><i class="fas fa-3x fa-user-graduate"></i><br>&nbsp;Total&nbsp;Student</a></li>
+					</ul>
+
+				
+			</div>
+		</div>
+		
+		
+		<div class="dashboard"> 
+			<div id="heading_dash">
+				<a href="manage_students"><i class="fas fa-book-open"></i> Course</a>
+			</div>
+			<div id="dash_feture">
+				<ul >
+					<li><a href="addcourse/"><i class="fas fa-3x fa-plus-circle"></i> <br> Add Course</a></li>
+					<li><a href="editcourse1/"><i class="fas fa-3x fa-edit"></i> <br> Update Course</a></li>
+					<li><a href="addbatch/"><i class="fas fa-3x fa-folder-plus"></i> <br> Add Batch</a></li>
+					{% comment %} <li><a href="printcourse/"><i class="fas fa-3x fa-edit"></i><br>&nbsp; Edit</a></li> {% endcomment %}
+					<li><a href="#"><i class="fas fa-3x fa-trash-alt"></i> <br>Delete course</a></li>
+					<li><a href="printcourse/"><i class="fas fa-3x fa-print"></i><br>&nbsp; Print</a></li>
+					<li><a href="{% url 'upload_pdf' %}"><i class="fas fa-3x fa-upload"></i>&nbsp;<br>Upload Notes</a></li>
+					
+				</ul>
+			</div>
+	 
+        </div>
+
+		{% comment %} <div class="dashboard"> 
+				<div id="heading_dash">
+					<a href="liveclass"><i class="fas fa-video"></i> Live Class Management</a>
+
+				</div>
+				<div id="dash_feture">
+					<ul>
+						<li><a href="livesession"><i class="fas fa-3x fa-video"></i> <br> Live Session</a></li>
+						<li><a href="zoom"><i class="fas fa-3x fa-video"></i> <br> Zoom</a></li>
+						<li><a href="google"><i class="fab fa-3x fa-google"></i><br>  Google Meet</a></li>
+						<li><a href="attendance"><i class="fas fa-3x fa-user-check"></i><br>  Attendance</a></li>
+						<li><a href="{% url 'upload_pdf' %}"><i class="fas fa-3x fa-upload"></i> <br>Upload Notes</a></li>
+
+					</ul>
+				</div>
+		</div> {% endcomment %}
+
+		{% comment %} <div class="dashboard">
+					<div id="heading_dash" class="link">
+						<a href="pyment"><i class="fas fa-user-check"></i>Student</a>
+
+					</div>
+					<div id="dash_feture">
+						<ul class="link">
+							<li><a href="totalstudent"><i class="fas fa-3x fa-user-graduate"></i><br>&nbsp; Total <br>Student</a></li>
+							<li><a href="batchlist/"><i class="fas fa-3x fa-book-open"></i><br>&nbsp; Active <br>&nbsp; Course</a></li>
+							<li><a href="totalRevenue"><i class="fas fa-3x fa-dollar-sign"></i><br>&nbsp; Revenue</a></li>
+							<li><a href="totalstudent"><i class="fas fa-3x fa-user-plus"></i><br>&nbsp; New Enrollments</a></li>
+						</ul>
+					</div> {% endcomment %}
+		</div> 
+		{% comment %} <div class="dashboard"> 
+					<div id="heading_dash">
+						<a href="manage_students"><i class="fas fa-credit-card"></i> Payment/Subscription</a>
+
+					</div>
+					<div id="dash_feture">
+						<ul class="link">
+							<li><a href="feescollection"><i class="fas fa-3x  fa-wallet"></i><br>Fees Collection</a></li>
+							<li><a href="phonepay"><i class="fas fa-3x fa-mobile-alt"></i><br> PhonePe</a></li>
+							<li><a href="google"><i class="fab fa-3x  fa-google"></i><br>&nbsp;Google Pay</a></li>
+							<li><a href="subscription"><i class="fas fa-3x fa-credit-card"></i><br>&nbsp; Subscription<br>&nbsp;&nbsp;&nbsp;Plans</a></li>
+						</ul>	
+					</div> {% endcomment %}
+		</div>
+		{% comment %} <div class="dashboard">
+					<div id="heading_dash">
+						<a href="manage_students"><i class="fas fa-comments"></i> Communication</a>
+
+					</div>
+					<div id="dash_feture">
+						<ul class="link">
+							<li><a href="email"><i class="fas fa-3x fa-envelope"></i> <br> &nbsp; Email</a></li>
+							<li><a href="whatsapp"><i class="fab fa-3x fa-whatsapp"></i><br>WhatsApp</a></li>
+							<li><a href="feesback"><i class="fas fa-3x fa-comment-dots"></i><br>&nbsp;Feedback <br> Queries</a></li>
+							<li><a href="instructor"><i class="fas fa-3x fa-comments"></i><br>&nbsp;Instructor & <br>Student Chat</a></li>
+						</ul>
+					</div> {% endcomment %}
+		</div> 
+	</div>
+
+{% endblock %}

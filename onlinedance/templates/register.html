@@ -1,0 +1,311 @@
+{% extends 'masterpage.html' %}
+{% load static %}
+
+{% block popular %}
+
+{% endblock %}
+
+{% block course %}
+
+
+{% endblock %}
+
+{% block slider %}
+
+
+{% endblock %}
+
+{% block latest %}
+
+{% endblock %}
+
+{% block gallery %}
+   
+{% endblock %}
+
+{% block container %}
+
+{% endblock %}
+
+
+
+
+{% block banner %}
+
+
+<link rel="stylesheet" href="{% static 'css/form.css' %}">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<link rel="stylesheet" href="">
+<script>
+       function checkname(){
+            var name=document.getElementById("name").value;
+            reg = /^[a-zA-z ]+$/;
+            if(!reg.test(name)){
+                document.getElementById('s1').innerHTML="invalid name snytax"
+            }else{
+                document.getElementById('s1').innerHTML="";
+            }
+        }
+
+        function checkmob(){
+            var mobile=document.getElementById("mobile").value
+            var  reg=/^[6-9][0-9]{9}$/;
+            if(!reg.test(mobile)){
+                document.getElementById('s2').innerHTML="invalid number"
+            }else{
+                document.getElementById('s2').innerHTML=""
+            }
+        }
+
+        function checkemail(){
+            var email=document.getElementById("email").value
+            var reg=/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+            if(!reg.test(email)){
+                document.getElementById('s3').innerHTML="create strong email"
+            }else{
+                document.getElementById('s3').innerHTML=""
+            }
+                
+             
+        }
+
+        function checkpwd(){
+            var pwd=document.getElementById("pwd").value
+            var reg=/^[A-Z][A-Za-z0-9@#$%^&+=*!?-]{7,}$/;
+            if(!reg.test(pwd)){
+                document.getElementById('s4').innerHTML="create strong password"
+
+            }else{
+                document.getElementById('s4').innerHTML=""
+            }
+        }
+
+        function checkadd() {
+            var address = document.getElementById("address").value;
+            var reg = /^[A-Za-z0-9\s,.\-&]{1,100}$/; 
+
+            if (!reg.test(address)) {
+                document.getElementById('s5').innerHTML = "Enter a valid address"; 
+            } else {
+                document.getElementById('s5').innerHTML = ""; 
+            }
+        }
+
+
+        function checkcity(){
+            var city=document.getElementById("city").value;
+            var reg=/^[a-zA-z ]+$/;
+            if(!reg.test(city)){
+                document.getElementById('s6').innerHTML="Enter a city";
+            
+            }else{
+                document.getElementById('s6').innerHTML=""
+            }
+        }
+        
+        function validateDOB() {
+        var dobInput = document.getElementById("dob").value;
+        var errorMsg = document.getElementById("dobError");
+
+        if (!dobInput) {
+            errorMsg.innerHTML = "Please enter your Date of Birth.";
+            return false;
+        }
+
+        var dob = new Date(dobInput);
+        var today = new Date();
+        var minAge = 18;
+        var minDate = new Date();
+        minDate.setFullYear(today.getFullYear() - minAge);
+
+        if (dob > minDate) {
+            errorMsg.innerHTML = "You must be at least 18 years old.";
+            return false;
+        } else {
+            errorMsg.innerHTML = "";
+            return true;
+        }
+       }
+       
+
+    function submitForm(event) {
+    event.preventDefault(); // फॉर्म को डिफ़ॉल्ट सबमिशन से रोकना
+    let flag = true; // मान लें कि सब कुछ सही है
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const mobile = document.getElementById("mobile").value.trim();
+    const password = document.getElementById("pwd").value.trim();
+    const address = document.getElementById("address").value.trim();
+    const city = document.getElementById("city").value.trim();
+    const dob = document.getElementById("dob").value.trim();
+
+    // Name Validation
+    if (name === "") {
+        document.getElementById("s1").innerHTML = "Enter your name";
+        flag = false;
+    } else {
+        document.getElementById("s1").innerHTML = "";
+    }
+
+    // Mobile Validation
+    if (mobile === "" || !/^\d{10}$/.test(mobile)) {
+        document.getElementById("s2").innerHTML = "Enter a valid 10-digit mobile number";
+        flag = false;
+    } else {
+        document.getElementById("s2").innerHTML = "";
+    }
+
+    // Email Validation
+    if (email === "" || !/^\S+@\S+\.\S+$/.test(email)) {
+        document.getElementById("s3").innerHTML = "Enter a valid email";
+        flag = false;
+    } else {
+        document.getElementById("s3").innerHTML = "";
+    }
+
+    // Password Validation
+    if (password === "" || password.length < 6) {
+        document.getElementById("s4").innerHTML = "Password must be at least 6 characters";
+        flag = false;
+    } else {
+        document.getElementById("s4").innerHTML = "";
+    }
+
+    // Address Validation
+    if (address === "") {
+        document.getElementById("s5").innerHTML = "Enter your address";
+        flag = false;
+    } else {
+        document.getElementById("s5").innerHTML = "";
+    }
+
+    // City Validation
+    if (city === "") {
+        document.getElementById("s6").innerHTML = "Enter your city";
+        flag = false;
+    } else {
+        document.getElementById("s6").innerHTML = "";
+    }
+
+    // Gender Validation
+    let genderChecked = false;
+    let genderRadios = document.getElementsByName("gender");
+    for (let i = 0; i < genderRadios.length; i++) {
+        if (genderRadios[i].checked) {
+            genderChecked = true;
+            break;
+        }
+    }
+    if (!genderChecked) {
+        document.getElementById("s7").innerHTML = "Select gender";
+        flag = false;
+    } else {
+        document.getElementById("s7").innerHTML = "";
+    }
+
+    // DOB Validation
+    if (dob === "") {
+        document.getElementById("dobError").innerHTML = "Enter your date of birth";
+        flag = false;
+    } else {
+        document.getElementById("dobError").innerHTML = "";
+    }
+
+    // अगर कोई फील्ड गलत है तो फॉर्म सबमिट नहीं होगा
+    if (!flag) {
+        return false;
+    }
+
+    // अगर सब वैलिडेशन सही है तो फॉर्म को सबमिट करें
+    document.getElementById("danceForm").submit();
+}
+
+
+
+        
+</script>
+<div id="super">
+    {% comment %} <div id="super1">
+        <h1>Welcome to Online Dance Academy</h1>
+        <img src="images/OIP(2).jpeg" alt="Dance Image 1">
+        <img src="images/OIP(1).jpeg" alt="Dance Image 2">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+    </div> {% endcomment %}
+
+    <div id="upperdiv">
+        <div id="main">
+            <form method="POST" class="form-container" id="danceForm" onsubmit="submitForm(event)">
+                {% csrf_token %}
+                <table cellpadding="4" cellspacing="0" id="dynamic_field">
+                    <h1 style="text-align:center; font-size:30px"><b>Registration Form</b></h1>
+                    <tr>
+                        
+                        <td>Name:<input type="text" name="name" class="form1" placeholder="Name" id="name"  onkeyup=" checkname()"><samp style="color: red; font-size: 13px" id="s1"></samp></td>
+                        
+                    </tr>
+                    <tr>
+                        
+                        <td>Mobile:<input type="text" maxlength="10" name="mobile" id="mobile"  class="form1"  placeholder="+91XXXXXXXXXX" onkeyup=" checkmob()"><samp style="color: red; font-size: 13px" id="s2">{{ out }}</samp></td>
+                    </tr>
+                    <tr>
+                        
+                        <td>Email:<input type="email" name="email" id="email"  class="form1" placeholder="Email"  onkeyup=" checkemail()"><samp style="color: red; font-size: 13px" id="s3">{{ output }}</samp></td>
+                    </tr>
+                    <tr>
+                       
+                        <td>Password:<input type="password" name="password"class="form1" placeholder="Password"  onkeyup=" checkpwd()" id="pwd"><samp style="color: red; font-size: 13px" id="s4"></samp></td>
+                    </tr>
+                    <tr>
+                        <td>Address<input type="text" name="address"  class="form1" placeholder="Address"  onkeyup=" checkadd()" id="address"><samp style="color: red; font-size: 13px" id="s5"></samp></td>
+                    </tr>
+                    <tr>
+                        <td>City:<input type="text" name="city"class="form1" placeholder="City" id="city" onkeyup="checkcity()"><samp style="color: red; font-size: 13px;" id="s6"></samp></td>
+                    </tr>
+                    <tr>
+                       <!-- <td class="lable-font">Gender:</td>  -->
+                        <td>Gemder:
+                            <input type="radio" name="gender" value="Male" id="male"> Male
+                            <input type="radio" name="gender" value="Female" id="female">Female
+                            <samp style="color: red; font-size: 13px" id="s7"></samp>
+                            <!-- <input type="radio" name="gender" value="Other" required> Other -->
+                        </td>
+                    </tr>
+                    <tr>
+                        <!-- <td class="lable-font">Date of Birth:</td> -->
+                        <td> Date of Brirth:
+                            <input type="date" name="dob"class="form1" id="dob" onblur="validateDOB()">
+                            <span id="dobError" style="color: red; font-size: 13px"></span>
+                        </td>
+                    <!-- <tr>
+                        <td class="lable-font">Date:</td>
+                        <td><input type="date" name="date" required class="form1"></td>
+                    </tr> -->
+                   
+                    <tr>
+                        <td colspan="2" style="text-align: center;">
+                            <button type="submit" class="btn-custom">Submit</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+
+{% endblock %}
+
+
+
+
+
+
+
+
+
+
+
+

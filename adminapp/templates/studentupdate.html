@@ -1,0 +1,196 @@
+{% extends 'masterpage.html' %}
+{% load static %}
+
+{% block popular %}
+
+{% endblock %}
+
+{% block course %}
+
+
+{% endblock %}
+
+{% block slider %}
+
+
+{% endblock %}
+
+{% block latest %}
+
+{% endblock %}
+
+{% block gallery %}
+   
+{% endblock %}
+
+{% block container %}
+
+{% endblock %}
+
+{% block Queries %}
+
+{% endblock %}
+{% block header  %} 
+
+<div class="container-fluid" id="mainfooter">
+	<div class="row">
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-envelope"></i>Ndaprahaldsahu@gamil.com</a></div>
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-phone"></i>+91 9301735616</a></div>
+		<div class="col-md-4"></div>
+		<div class="col-md-2 fs-2"><a href="#"><i class="fab fa-viber"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-google-plus-g"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-facebook-square"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-facebook-messenger"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-skype"></i></a></div>
+		{% comment %} <div class="col-md-1 fs-3"><a href="/login/">Login/</a><a href="/register/">Register</a></div> {% endcomment %}
+	</div>
+</div>
+<!-- Top header Close -->
+<div class="main-header">
+	<div class="container">
+		<div class="logo-wrap" itemprop="logo">
+			<img src="{% static 'images/dancelogo2.png' %}" style="margin-top:-40px;">
+			<!-- <h1>Education</h1> -->
+		</div>
+		<div class="nav-wrap">
+			<nav class="nav-desktop" id="navbarmy">
+				<ul class="menu-list">
+					<li><a href="/adminhome/" class="current">AdminHome</a></li>
+					<li><a href="/adminhome/logout1/">Logout</a></li>
+				</ul>
+			</nav>
+			<div id="bar">
+				<i class="fas fa-bars"></i>
+			</div>
+			<div id="close">
+				<i class="fas fa-times"></i>
+			</div>
+		</div>
+	</div>
+</div>
+</header>
+{% endblock %} 
+
+{% block banner %}
+
+<link rel="stylesheet" href="{% static 'css/update_student.css' %}">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<link rel="stylesheet" href="">
+     <div id="top">
+        <div id="main1">
+            {% for x in res %}
+            <form method="POST" class="form-container" id="danceForm">
+                {% csrf_token %}
+                <table cellpadding="4" cellspacing="0" id="dynamic_field">
+                    <tr>
+                        <td class="lable-font">Userid</td>
+                        <td><input type="text" name="userid" value="{{ x.userid }}" readonly></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Name:</td>
+                        <td><input type="text" name="name" required class="form1" value="{{ x.name }}"></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Mobile:</td>
+                        <td><input type="tel" name="mobile" id="mobile" required class="form1" value="{{ x.mobile }}"></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Email:</td>
+                        <td><input type="email" name="email" id="email" readonly class="form1" value="{{ x.email }}"></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Password:</td>
+                        <td><input type="password" name="password" required class="form1" value="{{ x.password }}"></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Address:</td>
+                        <td><input type="text" name="address" required class="form1" value="{{ x.address }}"></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">City:</td>
+                        <td><input type="text" name="city" required class="form1" value="{{ x.city }}"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="text-align: center;">
+                           
+                            <button type="submit" class="btn-custom">Submit</button>
+                           
+                        </td>
+                    </tr>
+                </table>
+            </form>
+            {% endfor %}
+        </div>
+    </div>
+
+
+
+{% endblock %}
+
+
+<!-----
+<link rel="stylesheet" href="{% static 'css/form.css' %}">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+<div id="super">
+
+    <div id="upperdiv">
+        <div id="main">
+            {% for x in res %}
+            <form method="POST" action="">
+                {% csrf_token %}
+            <table align="center" >
+                <tr>
+                    <td>userid</td>
+                    <td><input type="text" name="userid" value="{{ x.userid }}"></td>
+                </tr>
+                <tr>
+                    <td>Name:</td>
+                    <td><input type="text" name="name" value="{{ x.name }}"></td>
+                </tr>
+                <tr>
+                    <td>Moblie:</td>
+                    <td><input type="text" name="mobile" value="{{ x.mobile }}"></td>
+                </tr>
+                <tr>
+                    <td>Email:</td>
+                    <td><input type="email" name="email" value="{{ x.email }}" readonly></td>
+                </tr>
+                <tr>
+                    <td>Password:</td>
+                    <td><input type="password" name="password" value="{{ x.password }}"></td>
+                </tr>
+                <tr>
+                    <td>City:</td>
+                    <td><input type="text" name="city" value="{{ x.city }}"></td>
+                </tr>
+                <tr>
+                    <td>address:</td>
+                    <td><input type="text" name="address" value="{{ x.address }}"></td>
+                </tr>
+                <tr>
+                    <td align="center"><input type="submit" value="update"></td>
+                </tr>
+            </table>
+            
+            </form>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+
+ -->
+
+
+
+
+
+
+
+
+
+

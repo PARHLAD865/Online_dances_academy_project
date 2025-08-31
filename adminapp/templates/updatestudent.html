@@ -1,0 +1,167 @@
+{% extends 'masterpage.html' %}
+{% load static %}
+
+{% block popular %}
+
+{% endblock %}
+
+{% block course %}
+
+
+{% endblock %}
+
+{% block slider %}
+
+
+{% endblock %}
+
+{% block latest %}
+
+{% endblock %}
+
+{% block gallery %}
+   
+{% endblock %}
+
+{% block container %}
+
+{% endblock %}
+
+{% block Queries %}
+
+{% endblock %}
+{% block header  %} 
+
+<div class="container-fluid" id="mainfooter">
+	<div class="row">
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-envelope"></i>Ndaprahaldsahu@gamil.com</a></div>
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-phone"></i>+91 9301735616</a></div>
+		<div class="col-md-4"></div>
+		<div class="col-md-2 fs-2"><a href="#"><i class="fab fa-viber"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-google-plus-g"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-facebook-square"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-facebook-messenger"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-skype"></i></a></div>
+		{% comment %} <div class="col-md-1 fs-3"><a href="/login/">Login/</a><a href="/register/">Register</a></div> {% endcomment %}
+	</div>
+</div>
+<!-- Top header Close -->
+<div class="main-header">
+	<div class="container">
+		<div class="logo-wrap" itemprop="logo">
+			<img src="{% static 'images/dancelogo2.png' %}" style="margin-top:-40px;">
+			<!-- <h1>Education</h1> -->
+		</div>
+		<div class="nav-wrap">
+			<nav class="nav-desktop" id="navbarmy">
+				<ul class="menu-list">
+					<li><a href="/adminhome/" class="current">AdminHome</a></li>
+					<li><a href="/adminhome/logout1/">Logout</a></li>
+				</ul>
+			</nav>
+			<div id="bar">
+				<i class="fas fa-bars"></i>
+			</div>
+			<div id="close">
+				<i class="fas fa-times"></i>
+			</div>
+		</div>
+	</div>
+</div>
+</header>
+{% endblock %} 
+
+
+
+{% block banner %}
+
+<link rel="stylesheet" href="{% static 'css/form.css' %}">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+
+  
+            <table class="table table-bordered">
+                <tr class="text-center table-dark fs-2">
+                    <th>UserID</th>
+                    <th>Name</th>
+                    <th>Mobile</th>
+                    <th>Email</th>
+                    <th>Password</th>
+                    <th>Address</th>
+                    <th>City</th>
+                    <th>Edit</th>
+                </tr>
+            
+                {% if res and res|length > 0 %}
+                {% for x in res %}
+                    <tr class="text-center">
+                        <td>{{ x.userid }}</td>
+                        <td>{{ x.name }}</td>
+                        <td>{{ x.mobile }}</td>
+                        <td>{{ x.email }}</td>
+                        <td>{{ x.password }}</td>
+                        <td>{{ x.address }}</td>
+                        <td>{{ x.city }}</td>
+                        <td><button style=" background-color: blue; border-radius: 10px;">
+                            <a href="/adminhome/studentupdate/?userid={{ x.userid }}" style="text-decoration: none; color: black; ">Edit</a>
+                            
+                        </button></th>
+                    </tr>
+                {% endfor %}
+            {% else %}
+                <tr>
+                    <td colspan="8" class="text-center">No records found.</td>
+                </tr>
+            {% endif %}
+            
+            </table>
+            
+            {% comment %} <table class="table table-bordered">
+                <tr class="text-center  table-dark fs-2">
+                    <th>userid</th>
+                    <th>Name</th>
+                    <th>Moblie</th>
+                    <th>Email</th>
+                    <th>Password</th>
+                    <th>Address</th>
+                    <th>City</th>
+                    <th>Edit</th>
+                </tr>
+        
+                {% for x in res %}
+                 <tr class="text-center">
+                    <td>{{ x.userid }}</td>
+                    <td>{{ x.name }}</td>
+                    <td>{{ x.mobile }}</td>
+                    <td>{{ x.email }}</td>
+                    <td>{{ x.password }}</td>
+                    <td>{{ x.address }}</td>
+                    <td>{{ x.city }}</td>
+                    <td><button style=" background-color: blue; border-radius: 10px;"><a href="/adminhome/studentupdate/?userid={{ x.userid }}" style="text-decoration: none; color: black; ">Edit</a></button></th>
+                            
+                 </tr>
+                {% endfor %}
+        
+            </table>
+          {% endcomment %}
+      
+   
+
+
+
+
+{% endblock %}
+
+
+
+
+
+
+
+
+
+
+
+

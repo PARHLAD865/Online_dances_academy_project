@@ -1,0 +1,165 @@
+{% extends 'masterpage.html' %}
+{% load static %}
+
+{% block popular %}
+
+{% endblock %}
+
+{% block course %}
+
+
+{% endblock %}
+
+{% block slider %}
+
+
+{% endblock %}
+
+{% block latest %}
+
+{% endblock %}
+
+{% block gallery %}
+   
+{% endblock %}
+
+{% block container %}
+
+{% endblock %}
+
+{% block Queries %}
+
+{% endblock %}
+{% block header  %} 
+
+<div class="container-fluid" id="mainfooter">
+	<div class="row">
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-envelope"></i>Ndaprahaldsahu@gamil.com</a></div>
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-phone"></i>+91 9301735616</a></div>
+		<div class="col-md-4"></div>
+		<div class="col-md-2 fs-2"><a href="#"><i class="fab fa-viber"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-google-plus-g"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-facebook-square"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-facebook-messenger"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-skype"></i></a></div>
+		{% comment %} <div class="col-md-1 fs-3"><a href="/login/">Login/</a><a href="/register/">Register</a></div> {% endcomment %}
+	</div>
+</div>
+<!-- Top header Close -->
+<div class="main-header">
+	<div class="container">
+		<div class="logo-wrap" itemprop="logo">
+			<img src="{% static 'images/dancelogo2.png' %}" style="margin-top:-40px;">
+			<!-- <h1>Education</h1> -->
+		</div>
+		<div class="nav-wrap">
+			<nav class="nav-desktop" id="navbarmy">
+				<ul class="menu-list">
+					<li><a href="/adminhome/" class="current">AdminHome</a></li>
+					<li><a href="/adminhome/logout1/">Logout</a></li>
+				</ul>
+			</nav>
+			<div id="bar">
+				<i class="fas fa-bars"></i>
+			</div>
+			<div id="close">
+				<i class="fas fa-times"></i>
+			</div>
+		</div>
+	</div>
+</div>
+</header>
+
+		
+
+{% endblock %} 
+
+
+
+
+{% block banner %}
+
+<link rel="stylesheet" href="{% static 'css/form.css' %}">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<link rel="stylesheet" href="">
+<div id="super">
+    {% comment %} <div id="super1">
+        <h1>Welcome to Online Dance Academy</h1>
+        <img src="images/OIP(2).jpeg" alt="Dance Image 1">
+        <img src="images/OIP(1).jpeg" alt="Dance Image 2">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+    </div> {% endcomment %}
+
+    <div id="upperdiv">
+        <div id="main">
+            <form method="POST" class="form-container" id="danceForm">
+                {% csrf_token %}
+                <table cellpadding="4" cellspacing="0" id="dynamic_field">
+                    <tr>
+                        <td class="lable-font">Name:</td>
+                        <td><input type="text" name="name" required class="form1" placeholder="Name"></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Mobile:</td>
+                        <td><input type="tel" name="mobile" id="mobile" required class="form1" placeholder="+91XXXXXXXXXX"></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Email:</td>
+                        <td><input type="email" name="email" id="email" required class="form1" placeholder="Email"></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Password:</td>
+                        <td><input type="password" name="password" required class="form1" placeholder="Password"></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Address:</td>
+                        <td><input type="text" name="address" required class="form1" placeholder="Address"></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">City:</td>
+                        <td><input type="text" name="city" required class="form1" placeholder="City"></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Gender:</td>
+                        <td>
+                            <input type="radio" name="gender" value="Male" required> Male
+                            <input type="radio" name="gender" value="Female" required> Female
+                            <input type="radio" name="gender" value="Other" required> Other
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Date of Birth:</td>
+                        <td><input type="date" name="dob" required class="form1"></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Date:</td>
+                        <td><input type="date" name="date" required class="form1"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="text-align: center;">
+                            <button type="submit" class="btn-custom">Submit</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+
+{% endblock %}
+
+
+
+
+
+
+
+
+
+
+
+

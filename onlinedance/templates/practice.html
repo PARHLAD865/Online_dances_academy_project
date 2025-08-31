@@ -1,0 +1,171 @@
+{% extends 'masterpage.html' %}
+{% load static %}
+
+{% block banner %}
+
+<link rel="stylesheet" href="{% static 'css/form.css' %}">
+<style>
+    #welcome img {
+        height: 350px;
+        width: 350px;
+        margin: 10px;
+    }
+    #welcome h1 {
+        color: blue;
+        margin-left: 50px;
+        font-size: 40px;
+    }
+    #super {
+        display: flex;
+        width: 100%;
+        height: 100%;
+        background-color: gray;
+    }
+    #super1 {
+        width: 800px;
+        margin-top: 30px;
+        margin-left: 30px;
+        color: white;
+        font-size: 20px;
+    }
+    #upperdiv {
+        width: 600px;
+        margin-top: 30px;
+        height: 100vh;
+    }
+    #main {
+        width: 600px;
+        background-color: #4CAF50;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 25px;
+    }
+    .form-container {
+        background-color: white;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        opacity: 0.9;
+    }
+    .form1 {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 15px;
+        box-sizing: border-box;
+    }
+    .btn-custom {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        background: linear-gradient(90deg, #7eacda, #e68d08d0);
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+        width: 200px;
+    }
+    .btn-custom:hover {
+        background: linear-gradient(45deg, #1a252f, #2c3e50);
+    }
+    td {
+        padding: 8px;
+    }
+</style>
+
+<div id="super">
+    <div id="super1">
+        <div id="welcome">
+            <h1>Welcome to Online Dance Academy</h1>
+            <img src="{% static 'images/OIP (2).jpeg' %}" alt="">
+            <img src="{% static 'images/OIP (1).jpeg' %}" alt="">
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta possimus facere libero incidunt adipisci minima dolor, nesciunt praesentium voluptatem nihil modi, officia hic maxime sint sed corrupti vero, dicta illum!</p>
+    </div>
+    <div id="upperdiv">
+        <div id="main">
+            <form method="POST" class="form-container">
+                {% csrf_token %}
+                <table cellpadding="4" cellspacing="0" id="dynamic_field">
+                    <tr>
+                        <td>Name:</td>
+                        <td><input type="text" name="name" required class="form1" placeholder="Name"></td>
+                    </tr>
+                    <tr>
+                        <td>Mobile:</td>
+                        <td><input type="tel" name="mobile" required class="form1" placeholder="Mobile"></td>
+                    </tr>
+                    <tr>
+                        <td>Email:</td>
+                        <td><input type="email" name="email" required class="form1" placeholder="Email"></td>
+                    </tr>
+                    <tr>
+                        <td>Password:</td>
+                        <td><input type="password" name="password" required class="form1" placeholder="Password"></td>
+                    </tr>
+                    <tr>
+                        <td>Address:</td>
+                        <td><input type="text" name="address" required class="form1" placeholder="Address"></td>
+                    </tr>
+                    <tr>
+                        <td>City:</td>
+                        <td><input type="text" name="city" required class="form1" placeholder="City"></td>
+                    </tr>
+                    <tr>
+                        <td>Gender:</td>
+                        <td>
+                            <input type="radio" name="gender" value="Male" required> Male
+                            <input type="radio" name="gender" value="Female" required> Female
+                            <input type="radio" name="gender" value="Other" required> Other
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Date of Birth:</td>
+                        <td><input type="date" name="dob" required class="form1"></td>
+                    </tr>
+                    <tr>
+                        <td>Date:</td>
+                        <td><input type="date" name="date" required class="form1"></td>
+                    </tr>
+                    <!-- Dynamic Fields Section -->
+                    <tr>
+                        <td colspan="2">
+                            <button type="button" name="add" id="add" class="btn btn-success">Add More Fields</button>
+                        </td>
+                    </tr>
+                    <!-- End of Dynamic Fields Section -->
+                    <tr>
+                        <td colspan="2" style="text-align: center;">
+                            <button type="submit" class="btn-custom">Submit</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="text-align: center;">
+                            <span>{{ output }}</span>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- jQuery and Bootstrap Scripts -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+<script>
+$(document).ready(function(){
+    var i = 1;
+    $('#add').click(function(){
+        i++;
+        $('#dynamic_field').append('<tr id="row'+i+'"><td>Additional Info:</td><td><input type="text" name="additional_info[]" class="form1" placeholder="Additional Info"></td><td><button type="button" name="remove" id="'+i+'" class="btn btn-danger btn_remove">X</button></td></tr>');
+    });
+    $(document).on('click', '.btn_remove', function(){
+        var button_id = $(this).attr("id");
+        $('#row'+button_id+'').remove();
+    });
+});
+</script>
+
+{% endblock %}

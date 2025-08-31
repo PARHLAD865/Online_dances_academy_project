@@ -1,0 +1,147 @@
+{% extends 'masterpage.html' %}
+{% load static %}
+
+{% block popular %}
+
+{% endblock %}
+
+{% block course %}
+
+
+{% endblock %}
+
+{% block slider %}
+
+
+{% endblock %}
+
+{% block latest %}
+
+{% endblock %}
+
+{% block gallery %}
+   
+{% endblock %}
+
+{% block container %}
+
+{% endblock %}
+
+{% block Queries %}
+
+{% endblock %}
+
+{% block header  %} 
+
+<div class="container-fluid" id="mainfooter">
+	<div class="row">
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-envelope"></i>Ndaprahaldsahu@gamil.com</a></div>
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-phone"></i>+91 9301735616</a></div>
+		<div class="col-md-4"></div>
+		<div class="col-md-2 fs-2"><a href="#"><i class="fab fa-viber"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-google-plus-g"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-facebook-square"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-facebook-messenger"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-skype"></i></a></div>
+		{% comment %} <div class="col-md-1 fs-3"><a href="/login/">Login/</a><a href="/register/">Register</a></div> {% endcomment %}
+	</div>
+</div>
+<!-- Top header Close -->
+<div class="main-header">
+	<div class="container">
+		<div class="logo-wrap" itemprop="logo">
+			<img src="{% static 'images/dancelogo2.png' %}" style="margin-top:-40px;">
+			<!-- <h1>Education</h1> -->
+		</div>
+		<div class="nav-wrap">
+			<nav class="nav-desktop" id="navbarmy">
+				<ul class="menu-list">
+					<li><a href="/adminhome/" class="current">AdminHome</a></li>
+					<li><a href="/adminhome/logout1/">Logout</a></li>
+				</ul>
+			</nav>
+			<div id="bar">
+				<i class="fas fa-bars"></i>
+			</div>
+			<div id="close">
+				<i class="fas fa-times"></i>
+			</div>
+		</div>
+	</div>
+</div>
+</header>
+
+		
+
+{% endblock %} 
+
+  
+{% block banner %}
+  <link rel="stylesheet" href="{% static 'addcourse.css' %}">
+
+ <div id="main">
+    {% for x in res %}
+  <form method="POST" class="form-container" id="danceForm">
+    {% csrf_token %}
+    <table id="dynamic_field ">
+        <tr>
+            <td>Course id</td>
+            <td><input type="text" name="courseid" value="{{ x.courseid }}" readonly></td>
+        </tr>
+       
+        <tr>
+            
+
+
+            <td class="lable-font">Course Category:</td>
+            <td>
+                <div class="radio-container">
+                    <label><input type="radio" name="categorg" value="classical" required> Classical</label>
+                    <label><input type="radio" name="categorg" value="western" required> Western</label>
+                </div>
+                 <span style="font-size:15px">Selected Category:{{ x.categorg }}</span>
+            </td>
+            
+        </tr>
+        <tr>
+            <td class="lable-font">Course Name</td>
+            <td>
+                <input type="text" name="coursename" class="form1" value="{{ x.coursename }}" required>
+            </td>
+        </tr>
+        <tr>
+            <td class="lable-font">Course Duration</td>
+            <td>
+                <input type="text" name="duration" class="form1" value="{{ x.duration }}" required>
+            </td>
+        </tr>
+        <tr>
+            <td class="lable-font">Course Fees</td>
+            <td>
+                <input type="text" name="fees" class="form1" value="{{ x.fees }}" required>
+            </td>
+        </tr>
+        <tr>
+            <td class="lable-font">Course Details</td>
+            <td>
+                <textarea rows="5" cols="20" name="Coursedetails" class="form1">{{ Coursedetails }}</textarea>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align: center;">
+                <input type="submit" value="Update" class="btn-custom">
+            </td>
+        </tr>
+    </table>
+ </form>
+ {% endfor %}
+</div>
+
+{% endblock %}
+
+
+
+
+
+ 

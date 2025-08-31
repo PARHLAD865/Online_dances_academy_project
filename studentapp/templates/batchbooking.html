@@ -1,0 +1,144 @@
+{% extends 'masterpage.html' %}
+{% load static %}
+
+{% block popular %}
+
+{% endblock %}
+
+{% block course %}
+
+
+{% endblock %}
+
+{% block slider %}
+
+
+{% endblock %}
+
+{% block latest %}
+
+{% endblock %}
+
+{% block gallery %}
+   
+{% endblock %}
+
+{% block container %}
+
+{% endblock %}
+
+{% block header  %} 
+
+<div class="container-fluid" id="mainfooter">
+	<div class="row">
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-envelope"></i>Ndaprahaldsahu@gamil.com</a></div>
+		<div class="col-md-2 fs-3"><a href="#"><i class="fas fa-phone"></i>+91 9301735616</a></div>
+		<div class="col-md-4"></div>
+		<div class="col-md-2 fs-2"><a href="#"><i class="fab fa-viber"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-google-plus-g"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-facebook-square"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-facebook-messenger"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+		<a href=""><i class="fab fa-skype"></i></a></div>
+		{% comment %} <div class="col-md-1 fs-3"><a href="/login/">Login/</a><a href="/register/">Register</a></div> {% endcomment %}
+	</div>
+</div>
+<!-- Top header Close -->
+<div class="main-header">
+	<div class="container">
+		<div class="logo-wrap" itemprop="logo">
+			<img src="{% static 'images/dancelogo2.png' %}" style="margin-top:-40px;">
+			<!-- <h1>Education</h1> -->
+		</div>
+		<div class="nav-wrap">
+			<nav class="nav-desktop" id="navbarmy">
+				<ul class="menu-list">
+					<li><a href="/" class="current">Home</a></li>
+					<li><a href="/adminhome/logout1/">Logout</a></li>
+				</ul>
+			</nav>
+			<div id="bar">
+				<i class="fas fa-bars"></i>
+			</div>
+			<div id="close">
+				<i class="fas fa-times"></i>
+			</div>
+		</div>
+	</div>
+</div>
+</header>
+
+		
+
+{% endblock %} 
+
+
+
+
+{% block banner %}
+
+<link rel="stylesheet" href="{% static 'css/form.css' %}">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<link rel="stylesheet" href="">
+<div id="super">
+     {% comment %} <div id="super1">
+        <h1>Welcome to Online Dance Academy</h1>
+        <img src="images/OIP(2).jpeg" alt="Dance Image 1">
+        <img src="images/OIP(1).jpeg" alt="Dance Image 2">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+    </div>  {% endcomment %}
+
+    <div id="upperdiv">
+        <div id="main">
+            {% for x in result %}
+            <form method="POST" class="form-container" id="danceForm">
+                {% csrf_token %}
+                <table cellpadding="4" cellspacing="0" id="dynamic_field">
+                     <tr>
+                        <td class="lable-fonr">Batch Id:</td>
+                        <td><input type="text" name="batchid"  class="form1" placeholder="Name" value="{{ x.batchid }}"  readonly></td>
+                     </tr>
+                    <tr>
+                        <td class="lable-font">Batch Title:</td>
+                        <td><input type="text" name="batchtitle"  class="form1" placeholder="Name" value="{{ x.batchtitle }}" required></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Startdate:</td>
+                        <td><input type="date" name="startdate" id="mobile" required class="form1" value="{{ x.startdate }}"></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Batchtiming:</td>
+                        <td><input type="date" name="bacthtiming" id="email"  class="form1" placeholder="Email" value="{{ x.bacthtiming }}" readonly></td>
+                    </tr>
+                    <tr>
+                        <td class="lable-font">Instructor Name:</td>
+                        <td><input type="text" name="name"  class="form1" placeholder="Password" value="{{ x.name }}" required></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="text-align: center;">
+                            <button type="submit" class="btn-custom">Submit</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+
+
+{% endblock %}
+
+
+
+
+
+
+
+
+
+
+
+
